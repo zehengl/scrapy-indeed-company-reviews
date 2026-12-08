@@ -1,6 +1,6 @@
 -r requirements.txt
 beautifulsoup4==4.15.0
-jupyterlab==4.6.6
+jupyterlab==4.6.7
 pandas==3.1.2
 pip-check-updates==0.29.0
 Scrapy==2.20.0
