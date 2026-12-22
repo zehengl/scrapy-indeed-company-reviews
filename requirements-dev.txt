@@ -4,4 +4,4 @@ jupyterlab==4.7.0
 pandas==3.1.2
 pip-check-updates==0.29.0
 Scrapy==2.20.0
-tqdm==4.70.1
+tqdm==4.70.2
